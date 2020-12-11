@@ -1,0 +1,29 @@
+## # Research into the causes: the shortage of doctors that is not one
+
+There is a lack of doctors in Germany, especially in rural regions. There is a shortage of specialists - child and youth psychiatrists, dermatologists, ophthalmologists - but there is a particularly frequent lack of general ready urgent care practitioners. However, the number of doctors in Germany is higher than ever. How is that possible [great post to read](https://www.getready.com/).
+
+There are enough doctors in numbers. But from the perspective of the rural regions, these are unfavorably distributed. While there is a lack of family doctors in rural areas, the density of doctors in some cities or individual regions is disproportionately high. Another factor: More and more doctors work in hospitals - fewer and fewer in private practices. And the shortage of doctors in rural regions is worsening because more and more elderly people live there and the need is accordingly higher in proportion. In addition, many doctors, especially young ones, do not find a practice in rural areas attractive. They often earn less there, have to struggle with more bureaucratisation, and there is also poorer infrastructure. 
+
+Politicians know the problem - and have passed several laws to secure medical care in rural areas and to make the profession of country doctor more attractive. At the same time, politicians and suppliers are relying on new technological solutions - including telemedicine.
+Telemedical solutions are intended to alleviate the supply bottleneck
+Telemedicine is intended to help overcome the physical distance between doctor and patient or between doctors. Telemedicine can, for example, record patient health data by means of telecommunications and IT and transmit and process it from the patient to the doctor or between doctors and clinics. This creates new opportunities for health care. 
+
+
+With the help of a tablet, he then sends the values   in encrypted form to the family doctor's practice, where they are automatically assigned to the patient record. If necessary, the doctor can connect to a secure video conference and start a medical consultation, ask questions or answer.
+
+In practice, this saves time for the doctor. He can ensure supply and even increase the number of home calls if necessary. This is a great relief, especially in sparsely populated regions that require long journeys.
+The emergency doctor - first aid from the control center
+An example of how telemedicine can improve medical care in an acute emergency is the tele-emergency doctor. A tele-emergency doctor does not ride in the ambulance, but works from a tele-emergency doctor center. The rescue personnel will consult him in an emergency. The paramedics then send him the patient's vital data such as EKG , blood pressure or pulse from the ambulance directly to the control center using telecommunications and diagnostic technology. In addition, the tele-emergency doctor sees the patient through a camera and can speak to and instruct the paramedics via microphone. 
+
+Thanks to the tele-emergency doctor, an emergency doctor is always available to the rescue service personnel who are on duty in the ambulance. The time until an emergency doctor arrives on site is bridged or the ready urgent care doctor on-site can get a second opinion himself. Another special feature: The tele-emergency doctor in the control center can even take care of several missions almost in parallel using different screens. The result: Doctors can be deployed in a more targeted manner, direct emergency medical care can be improved and costs reduced.
+Tele-Stroke-Units - telemedical stroke treatment
+The ideal care after a stroke is offered by specialized stroke units, so-called stroke units, with highly qualified specialists - but stroke units are hard to find in rural regions. With telemedicine, people can still be treated by these specialists, even if they suffer a stroke away from any stroke unit. 
+
+If a stroke patient comes to a regional health insurance company that is telemedically networked with a specialized clinic, the doctors at the regional hospital can connect the specialists to the specialist via video conference. He gets access to all relevant values   and patient information through telemedical transmission and can thus make a therapy recommendation. In most cases, the therapy takes place on site in a rural hospital, only some of the patients have to be transferred to a special clinic. Telemedicine thus enables timely diagnosis and therapy and thus local care for stroke patients.
+
+Telemonitoring - the patient helps
+Patients can use telemedicine directly, for example by means of telemonitoring. It is particularly suitable for the chronically ill who need to be monitored closely - such as people with chronic heart failure . With telemonitoring, the patient himself uses telemedicine devices to collect values   such as weight, blood pressure, heart rate or oxygen saturation. The data is then immediately and automatically transmitted to the doctor, who checks it regularly. 
+
+Telemonitoring has the advantage on the one hand that the patient is actively involved in his treatment and always knows his values   exactly - on the other hand, more data is collected. In this way, the doctor can recognize more quickly when the patient's state of health is deteriorating and initiate appropriate measures.
+
+The successful use of telemedicine shows that new technologies can support and relieve doctors and have the potential to improve medical care, especially in rural areas. Because with the help of telemedicine, the spatial ready urgent care distance between (specialist) doctor and patient is bridged, competencies can be bundled and work [processes](https://www.macmillandictionary.com/dictionary/british/process_1)can be made more efficient.
